@@ -1,0 +1,292 @@
+#footer{
+  z-index: 20;
+  left:10%;
+  bottom: 5%;
+  font-size: 15pt;
+  background-color: black;
+}
+body{
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  font-family:  serif;
+  font-weight: 600;
+  font-size:28px;
+  color: #ffffff !important;
+  background-color: rgb(0, 0, 0);
+}
+
+
+#bak{
+  width: 1920px;
+  z-index: -10;
+  position:absolute;
+}
+/*
+#black{
+  width: 100%;
+  z-index: -9;
+  position:fixed;
+  opacity: 60%;
+}
+*/
+#svggroup{
+
+}
+
+[id^="SVG"], #PLUS {
+  width: 1920px;
+  height: 100vh;
+  position: absolute;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+#SVG8, #SVG9, #SVG11, #SVG12, #SVG13, #SVG18, #SVG19, #SVG22, #SVG25, #SVG27, #SVG28, #SVG30, #SVG32, #SVG33 {
+  z-index: -1;
+}
+#img{
+  position: absolute;
+  margin: auto;
+  /*filter: grayscale();*/
+
+
+}
+.images{
+  margin: 300px 0px 0px 300px;
+  width: 500px;
+}
+button{
+  position: absolute;
+  z-index: 40;
+  left: 10px;
+  top: 10px;
+}
+
+ /* Random Text */
+
+ #r{
+position: absolute;
+font-family: sans-serif;
+font-weight: 400;
+font-size:12px;
+color: white;
+
+
+width: 98%;
+height: 98%;
+
+}
+
+.r1{
+  z-index: 50;
+  left: 78%;
+  top: 35%;
+position: absolute;
+color: rgb(255, 255, 255);
+background-color: black;
+animation-duration: 5s;
+animation-name: hidetext;
+
+animation-iteration-count: infinite;
+animation-delay: 2s;
+opacity: 0;
+}
+@keyframes hidetext {
+0% {
+  opacity: 0%;
+}
+50%{
+  opacity: 100%;
+}
+100%{
+  opacity: 0%;
+
+}
+}
+
+.r2{
+  z-index: 50;
+  left: 50%;
+  top: 90%;
+position: absolute;
+color: rgb(255, 255, 255);
+background-color: black;
+animation-duration: 5s;
+animation-name: hidetext;
+animation-iteration-count: infinite;
+animation-delay: 7s;
+
+opacity: 0;
+}
+@keyframes hidetext {
+0% {
+  opacity: 0%;
+}
+50%{
+  opacity: 100%;
+}
+100%{
+  opacity: 0%;
+}
+}
+
+.r3{
+  z-index: 50;
+  right: 50%;
+  top: 20%;
+position: absolute;
+color: rgb(255, 255, 255);
+background-color: black;
+animation-duration: 5s;
+animation-name: hidetext;
+animation-iteration-count: infinite;
+animation-delay: 10s;
+
+opacity: 0;
+}
+@keyframes hidetext {
+0% {
+  opacity: 0%;
+}
+50%{
+  opacity: 100%;
+}
+100%{
+  opacity: 0%;
+}
+}
+
+
+.r4{
+  z-index: 50;
+  right: 70%;
+  top: 50%;
+position: absolute;
+color: rgb(255, 255, 255);
+background-color: black;
+animation-duration: 5s;
+animation-name: hidetext;
+animation-iteration-count: infinite;
+animation-delay: 15s;
+
+opacity: 0;
+}
+@keyframes hidetext {
+0% {
+  opacity: 0%;
+}
+50%{
+  opacity: 100%;
+}
+100%{
+  opacity: 0%;
+}
+}
+
+
+.r5{
+  z-index: 50;
+  right: 60%;
+  top: 80%;
+position: absolute;
+color: rgb(255, 255, 255);
+background-color: black;
+animation-duration: 5s;
+animation-name: hidetext;
+animation-iteration-count: infinite;
+animation-delay: 12s;
+
+opacity: 0;
+}
+@keyframes hidetext {
+0% {
+  opacity: 0%;
+}
+50%{
+  opacity: 100%;
+}
+100%{
+  opacity: 0%;
+}
+}
+
+
+.r6{
+  z-index: 50;
+  right: 20%;
+  top: 10%;
+position: absolute;
+color: rgb(255, 255, 255);
+background-color: black;
+animation-duration: 5s;
+animation-name: hidetext;
+animation-iteration-count: infinite;
+animation-delay: 8s;
+opacity: 0;
+}
+@keyframes hidetext {
+0% {
+  opacity: 0%;
+}
+50%{
+  opacity: 100%;
+}
+100%{
+  opacity: 0%;
+}
+}
+
+
+.r7{
+  z-index: 50;
+  right: 30%;
+  top: 70%;
+position: absolute;
+color: rgb(255, 255, 255);
+background-color: black;
+animation-duration: 5s;
+animation-name: hidetext;
+animation-iteration-count: infinite;
+animation-delay: 18s;
+opacity: 0;
+}
+@keyframes hidetext {
+0% {
+  opacity: 0%;
+}
+50%{
+  opacity: 100%;
+}
+100%{
+  opacity: 0%;
+}
+}
+
+
+.r8{
+  z-index: 50;
+  left: 10%;
+  top: 10%;
+position: absolute;
+color: rgb(255, 255, 255);
+background-color: black;
+animation-duration: 5s;
+animation-name: hidetext;
+animation-iteration-count: infinite;
+animation-delay: 1s;
+
+opacity: 0;
+}
+@keyframes hidetext {
+0% {
+  opacity: 0%;
+}
+50%{
+  opacity: 100%;
+}
+100%{
+  opacity: 0%;
+}
+}
